@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FaTrades Money Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container fade-in">
+    <div class="logo">
+      <img src="https://i.postimg.cc/pXvLZV52/Cuplikan-layar-2025-09-28-231415.png" alt="FaTrades Logo">
+      <h1>FaTrades Money Management</h1>
+    </div>
+
+    <div class="currency-switch">
+      <button id="usdBtn" class="active" onclick="setCurrency('USD')">💵 USD</button>
+      <button id="idrBtn" onclick="setCurrency('IDR')">💰 IDR</button>
+    </div>
+
+    <div class="calculator">
+      <h2>Risk Calculator</h2>
+      <p class="subtitle">Hitung risiko dan nilai per trade</p>
+
+      <input type="number" id="balance" placeholder="Total Modal">
+      <input type="number" id="risk" placeholder="Persentase Risiko (%)">
+      <button onclick="hitung()">Hitung</button>
+      <input type="text" id="hasil" placeholder="Hasil" readonly>
+    </div>
+
+    <footer>
+      <p>© 2025 FaTrades Community | Precision • Discipline • Success</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
